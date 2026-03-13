@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+# 🚫 敏感信息
+.vev
+
+# 🚫 测试文件夹
+test/
+
+# 大文件
+
+imitate/
+keep/
+resource/
+
+
+# 通用超大文件类型（兜底，防止漏网之鱼）
+*.tar
+*.rar
+*.zip
+*.7z
+*.docx
+*.iso
+# *.sql
+*.bak
